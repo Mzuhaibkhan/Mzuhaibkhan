@@ -19,7 +19,7 @@
     <!-- <a href="https://ayush-portfolio-jq2t.onrender.com" target="_blank">
       <img src="https://img.shields.io/badge/🌐_Live_Portfolio-46E3B7?style=for-the-badge&logo=render&logoColor=black&labelColor=0f172a" alt="Live Portfolio" />
     </a> -->
-    <a href="https://drive.google.com/file/d/1mHmMe2o_kAyr-mfGVgqTag-uEhVJoveK/view?usp=sharing" target="_blank">
+    <a href="https://drive.google.com/file/d/1AfT6-2FzGe1QBhmsTTW6x9BP5CkgkRoY/view?usp=drive_link" target="_blank">
       <img src="https://img.shields.io/badge/📄_Download_Resume-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=red&labelColor=1a1a2e" alt="Download Resume" />
     </a>
     <a href="https://www.linkedin.com/in/m-zuhaib-kh/" target="_blank">
@@ -49,7 +49,7 @@ name: Mohd Zuhaib Khan
 title: Full-Stack Developer & Data Science Undergrad
 education: B.Tech in Data Science (India)
 core_interests: [Full-Stack Web Dev, AI/ML, Autonomous Agents, FinTech]
-resume: https://drive.google.com/file/d/1mHmMe2o_kAyr-mfGVgqTag-uEhVJoveK/view?usp=sharing
+resume: https://drive.google.com/file/d/1AfT6-2FzGe1QBhmsTTW6x9BP5CkgkRoY/view?usp=drive_link
 current_focus: Building intelligent, scalable web applications & LLM agent workflows
 status: Open for software engineering, full-stack & AI/ML opportunities
 ```
